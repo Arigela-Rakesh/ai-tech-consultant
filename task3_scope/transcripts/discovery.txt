@@ -1,0 +1,11 @@
+Synthetic role-play script. Project Harbor Local Directory. Discovery meeting.
+[00:00] Consultant: What needs to change before you show the directory to local businesses?
+[00:09] Client: We want to rename the directory for the pilot. The public brand is Harbor Local.
+[00:24] Consultant: What should visitors see in the meantime?
+[00:30] Client: Please enable Staging Mode to show a Coming Soon page before we launch.
+[00:47] Client: We need to change the member search URL. People should be able to type find-a-member.
+[01:15] Consultant: Is the mobile layout changing this week?
+[01:22] Client: Maybe we should overhaul the mobile sidebar after launch?
+[01:40] Client: Deadline: staging review on Friday afternoon, if the launch team is available.
+[01:54] Client: Dependency: our admin will provide staging access and approve the URL.
+[02:10] Consultant: I'll write those points down for review.

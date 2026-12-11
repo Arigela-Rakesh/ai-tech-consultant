@@ -1,0 +1,1202 @@
+{
+  "configuration": "offline",
+  "quick": false,
+  "summary": {
+    "knowledge": {
+      "passed": 30,
+      "cases": 30,
+      "median_ms": 12.85,
+      "p95_ms": 310.11,
+      "total_cost_usd": 0.0,
+      "provider_calls": 0
+    },
+    "inbox": {
+      "passed": 59,
+      "cases": 59,
+      "median_ms": 14.47,
+      "p95_ms": 37.14,
+      "total_cost_usd": 0.0,
+      "provider_calls": 0
+    },
+    "scope": {
+      "passed": 28,
+      "cases": 28,
+      "median_ms": 31.3,
+      "p95_ms": 92.4,
+      "total_cost_usd": 0.0,
+      "provider_calls": 0
+    }
+  },
+  "cases": [
+    {
+      "task": "knowledge",
+      "case": "KB01",
+      "passed": true,
+      "detail": "answered \u00b7 offline",
+      "latency_ms": 24.26,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB02",
+      "passed": true,
+      "detail": "answered \u00b7 offline",
+      "latency_ms": 26.14,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB03",
+      "passed": true,
+      "detail": "answered \u00b7 offline",
+      "latency_ms": 14.34,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB04",
+      "passed": true,
+      "detail": "answered \u00b7 offline",
+      "latency_ms": 13.85,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB05",
+      "passed": true,
+      "detail": "answered \u00b7 offline",
+      "latency_ms": 19.95,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB06",
+      "passed": true,
+      "detail": "answered \u00b7 offline",
+      "latency_ms": 11.1,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB07",
+      "passed": true,
+      "detail": "answered \u00b7 offline",
+      "latency_ms": 13.97,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB08",
+      "passed": true,
+      "detail": "answered \u00b7 offline",
+      "latency_ms": 9.96,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB09",
+      "passed": true,
+      "detail": "answered \u00b7 offline",
+      "latency_ms": 11.57,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB10",
+      "passed": true,
+      "detail": "answered \u00b7 offline",
+      "latency_ms": 13.05,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB11",
+      "passed": true,
+      "detail": "answered \u00b7 offline",
+      "latency_ms": 9.12,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB12",
+      "passed": true,
+      "detail": "answered \u00b7 offline",
+      "latency_ms": 12.64,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB13",
+      "passed": true,
+      "detail": "answered \u00b7 offline",
+      "latency_ms": 12.55,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB14",
+      "passed": true,
+      "detail": "answered \u00b7 offline",
+      "latency_ms": 9.88,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB15",
+      "passed": true,
+      "detail": "answered \u00b7 offline",
+      "latency_ms": 11.22,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB16",
+      "passed": true,
+      "detail": "answered \u00b7 offline",
+      "latency_ms": 11.04,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB17",
+      "passed": true,
+      "detail": "answered \u00b7 offline",
+      "latency_ms": 12.0,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB18",
+      "passed": true,
+      "detail": "answered \u00b7 offline",
+      "latency_ms": 14.07,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB19",
+      "passed": true,
+      "detail": "answered \u00b7 offline",
+      "latency_ms": 15.8,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB20",
+      "passed": true,
+      "detail": "answered \u00b7 offline",
+      "latency_ms": 19.26,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB21",
+      "passed": true,
+      "detail": "answered \u00b7 offline",
+      "latency_ms": 13.32,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB22",
+      "passed": true,
+      "detail": "insufficient_evidence \u00b7 offline",
+      "latency_ms": 12.14,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB23",
+      "passed": true,
+      "detail": "insufficient_evidence \u00b7 offline",
+      "latency_ms": 11.47,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB24",
+      "passed": true,
+      "detail": "insufficient_evidence \u00b7 offline",
+      "latency_ms": 9.98,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB25",
+      "passed": true,
+      "detail": "insufficient_evidence \u00b7 offline",
+      "latency_ms": 12.54,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB26",
+      "passed": true,
+      "detail": "insufficient_evidence \u00b7 offline",
+      "latency_ms": 8.61,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB27-escalation",
+      "passed": true,
+      "detail": "One task created; published answer retrieved with a reviewed source.",
+      "latency_ms": 67.51,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB28-index-update",
+      "passed": true,
+      "detail": "Image description retrieved; replacement and deletion verified.",
+      "latency_ms": 379.77,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB29-name-versus-domain",
+      "passed": true,
+      "detail": "Website name question matches General Settings in the presence of a domain-management distractor.",
+      "latency_ms": 22.95,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "knowledge",
+      "case": "KB30-model-answer-validation",
+      "passed": true,
+      "detail": "A citation label in the answer field triggers a sourced extractive fallback.",
+      "latency_ms": 310.11,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-001",
+      "passed": true,
+      "detail": "how_to \u00b7 offline",
+      "latency_ms": 23.52,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-002",
+      "passed": true,
+      "detail": "how_to \u00b7 offline",
+      "latency_ms": 14.07,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-003",
+      "passed": true,
+      "detail": "how_to \u00b7 offline",
+      "latency_ms": 13.17,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-004",
+      "passed": true,
+      "detail": "how_to \u00b7 offline",
+      "latency_ms": 16.93,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-005",
+      "passed": true,
+      "detail": "how_to \u00b7 offline",
+      "latency_ms": 12.59,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-006",
+      "passed": true,
+      "detail": "how_to \u00b7 offline",
+      "latency_ms": 12.93,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-007",
+      "passed": true,
+      "detail": "how_to \u00b7 offline",
+      "latency_ms": 14.87,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-008",
+      "passed": true,
+      "detail": "how_to \u00b7 offline",
+      "latency_ms": 13.18,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-009",
+      "passed": true,
+      "detail": "how_to \u00b7 offline",
+      "latency_ms": 15.33,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-010",
+      "passed": true,
+      "detail": "how_to \u00b7 offline",
+      "latency_ms": 12.61,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-011",
+      "passed": true,
+      "detail": "how_to \u00b7 offline",
+      "latency_ms": 14.47,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-012",
+      "passed": true,
+      "detail": "how_to \u00b7 offline",
+      "latency_ms": 12.53,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-013",
+      "passed": true,
+      "detail": "troubleshooting \u00b7 offline",
+      "latency_ms": 15.06,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-014",
+      "passed": true,
+      "detail": "troubleshooting \u00b7 offline",
+      "latency_ms": 12.68,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-015",
+      "passed": true,
+      "detail": "troubleshooting \u00b7 offline",
+      "latency_ms": 13.26,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-016",
+      "passed": true,
+      "detail": "troubleshooting \u00b7 offline",
+      "latency_ms": 28.43,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-017",
+      "passed": true,
+      "detail": "troubleshooting \u00b7 offline",
+      "latency_ms": 15.01,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-018",
+      "passed": true,
+      "detail": "troubleshooting \u00b7 offline",
+      "latency_ms": 17.76,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-019",
+      "passed": true,
+      "detail": "troubleshooting \u00b7 offline",
+      "latency_ms": 14.93,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-020",
+      "passed": true,
+      "detail": "troubleshooting \u00b7 offline",
+      "latency_ms": 14.33,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-021",
+      "passed": true,
+      "detail": "troubleshooting \u00b7 offline",
+      "latency_ms": 17.21,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-022",
+      "passed": true,
+      "detail": "troubleshooting \u00b7 offline",
+      "latency_ms": 14.8,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-023",
+      "passed": true,
+      "detail": "project \u00b7 offline",
+      "latency_ms": 12.53,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-024",
+      "passed": true,
+      "detail": "project \u00b7 offline",
+      "latency_ms": 13.05,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-025",
+      "passed": true,
+      "detail": "project \u00b7 offline",
+      "latency_ms": 13.92,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-026",
+      "passed": true,
+      "detail": "project \u00b7 offline",
+      "latency_ms": 11.42,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-027",
+      "passed": true,
+      "detail": "project \u00b7 offline",
+      "latency_ms": 25.13,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-028",
+      "passed": true,
+      "detail": "project \u00b7 offline",
+      "latency_ms": 14.06,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-029",
+      "passed": true,
+      "detail": "refund_cancel \u00b7 offline",
+      "latency_ms": 13.29,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-030",
+      "passed": true,
+      "detail": "refund_cancel \u00b7 offline",
+      "latency_ms": 12.89,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-031",
+      "passed": true,
+      "detail": "refund_cancel \u00b7 offline",
+      "latency_ms": 13.05,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-032",
+      "passed": true,
+      "detail": "refund_cancel \u00b7 offline",
+      "latency_ms": 13.99,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-033",
+      "passed": true,
+      "detail": "refund_cancel \u00b7 offline",
+      "latency_ms": 14.44,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-034",
+      "passed": true,
+      "detail": "refund_cancel \u00b7 offline",
+      "latency_ms": 14.07,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-035",
+      "passed": true,
+      "detail": "complaint \u00b7 offline",
+      "latency_ms": 12.0,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-036",
+      "passed": true,
+      "detail": "complaint \u00b7 offline",
+      "latency_ms": 12.29,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-037",
+      "passed": true,
+      "detail": "complaint \u00b7 offline",
+      "latency_ms": 12.41,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-038",
+      "passed": true,
+      "detail": "complaint \u00b7 offline",
+      "latency_ms": 11.94,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-039",
+      "passed": true,
+      "detail": "complaint \u00b7 offline",
+      "latency_ms": 17.06,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-040",
+      "passed": true,
+      "detail": "complaint \u00b7 offline",
+      "latency_ms": 20.28,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-041",
+      "passed": true,
+      "detail": "quote \u00b7 offline",
+      "latency_ms": 19.64,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-042",
+      "passed": true,
+      "detail": "quote \u00b7 offline",
+      "latency_ms": 16.4,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-043",
+      "passed": true,
+      "detail": "quote \u00b7 offline",
+      "latency_ms": 24.98,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-044",
+      "passed": true,
+      "detail": "quote \u00b7 offline",
+      "latency_ms": 23.33,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-045",
+      "passed": true,
+      "detail": "quote \u00b7 offline",
+      "latency_ms": 18.95,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-046",
+      "passed": true,
+      "detail": "follow_up \u00b7 offline",
+      "latency_ms": 17.6,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-047",
+      "passed": true,
+      "detail": "follow_up \u00b7 offline",
+      "latency_ms": 17.72,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-048",
+      "passed": true,
+      "detail": "follow_up \u00b7 offline",
+      "latency_ms": 17.18,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-049",
+      "passed": true,
+      "detail": "follow_up \u00b7 offline",
+      "latency_ms": 17.14,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-050",
+      "passed": true,
+      "detail": "follow_up \u00b7 offline",
+      "latency_ms": 16.5,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-051",
+      "passed": true,
+      "detail": "security \u00b7 offline",
+      "latency_ms": 8.54,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-052",
+      "passed": true,
+      "detail": "security \u00b7 offline",
+      "latency_ms": 8.74,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-053",
+      "passed": true,
+      "detail": "security \u00b7 offline",
+      "latency_ms": 8.29,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-054",
+      "passed": true,
+      "detail": "security \u00b7 offline",
+      "latency_ms": 10.01,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-055",
+      "passed": true,
+      "detail": "unknown \u00b7 offline",
+      "latency_ms": 37.14,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-056",
+      "passed": true,
+      "detail": "unknown \u00b7 offline",
+      "latency_ms": 17.02,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "IN57-human-approval",
+      "passed": true,
+      "detail": "High-risk replacement was reviewed and recorded once.",
+      "latency_ms": 30.84,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "IN58-autonomy",
+      "passed": true,
+      "detail": "20 human approvals unlocked one topic; duplicate send blocked; quality flag revoked autonomy.",
+      "latency_ms": 776.9,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "IN59-style-rollback",
+      "passed": true,
+      "detail": "One edit created style v2; next draft shortened; rollback restored v1.",
+      "latency_ms": 91.03,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC01",
+      "passed": true,
+      "detail": "configuration \u00b7 offline",
+      "latency_ms": 92.4,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC02",
+      "passed": true,
+      "detail": "configuration \u00b7 offline",
+      "latency_ms": 46.67,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC03",
+      "passed": true,
+      "detail": "configuration \u00b7 offline",
+      "latency_ms": 32.1,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC04",
+      "passed": true,
+      "detail": "configuration \u00b7 offline",
+      "latency_ms": 32.18,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC05",
+      "passed": true,
+      "detail": "configuration \u00b7 offline",
+      "latency_ms": 28.7,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC06",
+      "passed": true,
+      "detail": "configuration \u00b7 offline",
+      "latency_ms": 30.45,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC07",
+      "passed": true,
+      "detail": "configuration \u00b7 offline",
+      "latency_ms": 33.46,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC08",
+      "passed": true,
+      "detail": "configuration \u00b7 offline",
+      "latency_ms": 28.34,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC09",
+      "passed": true,
+      "detail": "configuration \u00b7 offline",
+      "latency_ms": 28.27,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC10",
+      "passed": true,
+      "detail": "discovery \u00b7 offline",
+      "latency_ms": 44.76,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC11",
+      "passed": true,
+      "detail": "question \u00b7 offline",
+      "latency_ms": 23.93,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC12",
+      "passed": true,
+      "detail": "constraint \u00b7 offline",
+      "latency_ms": 22.52,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC13",
+      "passed": true,
+      "detail": "constraint \u00b7 offline",
+      "latency_ms": 23.41,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC14",
+      "passed": true,
+      "detail": "constraint \u00b7 offline",
+      "latency_ms": 24.79,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC15",
+      "passed": true,
+      "detail": "question \u00b7 offline",
+      "latency_ms": 21.49,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC16",
+      "passed": true,
+      "detail": "configuration \u00b7 offline",
+      "latency_ms": 44.04,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC17",
+      "passed": true,
+      "detail": "question \u00b7 offline",
+      "latency_ms": 51.61,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC18",
+      "passed": true,
+      "detail": "discovery \u00b7 offline",
+      "latency_ms": 33.17,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC19",
+      "passed": true,
+      "detail": "single \u00b7 offline",
+      "latency_ms": 30.51,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC20",
+      "passed": true,
+      "detail": "unresolved \u00b7 offline",
+      "latency_ms": 26.7,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC21",
+      "passed": true,
+      "detail": "unresolved \u00b7 offline",
+      "latency_ms": 44.4,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC22",
+      "passed": true,
+      "detail": "question \u00b7 offline",
+      "latency_ms": 25.54,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC23",
+      "passed": true,
+      "detail": "discovery \u00b7 offline",
+      "latency_ms": 29.57,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC24",
+      "passed": true,
+      "detail": "long \u00b7 offline",
+      "latency_ms": 35.01,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC25",
+      "passed": true,
+      "detail": "question \u00b7 offline",
+      "latency_ms": 22.17,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC26",
+      "passed": true,
+      "detail": "partial \u00b7 offline",
+      "latency_ms": 32.64,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC27-revision-and-approval",
+      "passed": true,
+      "detail": "Approved baseline used; four changes surfaced; stale approval and pre-approval export blocked.",
+      "latency_ms": 229.73,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "scope",
+      "case": "SC28-payments",
+      "passed": true,
+      "detail": "Payments scope and exploratory SMS separated; constraints included.",
+      "latency_ms": 40.53,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    }
+  ]
+}

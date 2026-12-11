@@ -1,0 +1,10 @@
+Synthetic role-play script. Project Harbor Local Directory. Follow-up on the discovery meeting.
+[00:00] Consultant: We have the earlier scope open. What did the launch team decide?
+[00:08] Client: Replace change the member search URL with configure the member search URL as find-harbor-business.
+[00:29] Client: Drop enable Staging Mode to show a Coming Soon page before we launch.
+[00:45] Consultant: Is Harbor Local still the pilot name?
+[00:50] Client: Yes, the directory name stays Harbor Local.
+[01:05] Client: Please add a new mobile search layout with neighborhood filters and an interactive map.
+[01:25] Client: Could we cover animated map icons in another phase?
+[01:35] Client: Deadline: move staging review from Friday to Monday morning.
+[01:50] Client: Dependency: send us the available neighborhood data before we quote the map work.

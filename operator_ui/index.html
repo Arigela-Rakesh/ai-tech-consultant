@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102a24">
+  <title>AI Tech Consultant</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/console.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="top-inner">
+      <a href="/" class="brand"><span class="mark" aria-hidden="true">BL</span> AI Tech Consultant</a>
+      <span id="run-mode" class="mode">Connecting</span>
+    </div>
+  </header>
+  <main>
+    <nav aria-label="Workspaces" class="tabs">
+      <button class="tab active" data-page="knowledge" aria-current="page">Knowledge Brain</button>
+      <button class="tab" data-page="inbox">Inbox Agent</button>
+      <button class="tab" data-page="scope">Meeting to Scope</button>
+    </nav>
+    <section id="knowledge" class="page">
+      <header class="intro"><h1>Knowledge Brain</h1><p>Ask about Brilliant Directories and see the source behind the answer.</p></header>
+      <div class="layout">
+        <div class="card">
+          <form id="ask">
+            <label for="question">Product question</label>
+            <textarea name="question" id="question" rows="3" maxlength="2500" required placeholder="Where can I change the website name?"></textarea>
+            <div class="actions">
+              <button class="primary">Ask Knowledge Brain</button>
+              <button type="button" id="sample-question">Try a sample</button>
+            </div>
+          </form>
+          <div id="answer" class="result" aria-live="polite"></div>
+        </div>
+        <aside class="rail">
+          <section class="card">
+            <h2>Expert queue</h2>
+            <div id="expert-tasks" class="stack" aria-live="polite"></div>
+          </section>
+          <section class="card">
+            <h2>Help center index</h2>
+            <p id="crawl-status" class="muted">Loading index status.</p>
+            <div class="actions"><button id="crawl" type="button">Check for updates</button><button id="crawl-refresh" type="button">Refresh status</button></div>
+          </section>
+        </aside>
+      </div>
+    </section>
+    <section id="inbox" class="page" hidden>
+      <header class="intro"><h1>Inbox Agent</h1><p>Draft grounded replies, review edits, and track what the agent learns.</p></header>
+      <div class="layout">
+        <div class="rail">
+          <div class="card">
+            <h2>New email</h2>
+            <form id="email-form" class="stack">
+              <label for="email-sample">Load a sample email</label><select id="email-sample"><option value="">Choose an email</option></select>
+              <label for="sender">From</label><input id="sender" name="from" type="email" required>
+              <label for="subject">Subject</label><input id="subject" name="subject" maxlength="240" required>
+              <label for="body">Message</label><textarea id="body" name="body" rows="5" maxlength="12000" required></textarea>
+              <div><button class="primary">Generate draft</button></div>
+            </form>
+          </div>
+          <div id="draft" class="card" aria-live="polite"><h2>Reply review</h2><p class="muted">Generate a draft or select a recent message to review it.</p></div>
+        </div>
+        <aside class="rail">
+          <section class="card"><h2>Recent emails</h2><div id="recent-mail" class="stack"></div></section>
+          <section class="card"><h2>Learning and outbox</h2><div id="learning" class="stack"></div></section>
+        </aside>
+      </div>
+    </section>
+    <section id="scope" class="page" hidden>
+      <header class="intro"><h1>Meeting to Scope</h1><p>Turn a transcript into requirements, estimates and a proposal for review.</p></header>
+      <div class="layout">
+        <div class="rail">
+          <div class="card">
+            <h2>Analyze a meeting</h2>
+            <form id="scope-form" class="stack">
+              <label for="scope-sample">Load a sample transcript</label>
+              <select id="scope-sample"><option value="">Choose a meeting</option><option value="discovery">Harbor Local discovery</option><option value="payments">Oakwell payments</option><option value="followup">Harbor Local follow-up</option></select>
+              <label for="project">Project name</label><input id="project" name="project" maxlength="90" required>
+              <label for="upload">Transcript file</label><input type="file" id="upload" accept=".txt,.md,text/plain">
+              <label for="transcript">Transcript</label><textarea id="transcript" name="transcript" rows="9" maxlength="45000" required></textarea>
+              <label class="check"><input type="checkbox" name="followup"> Compare with the approved baseline</label>
+              <div><button class="primary">Build scope package</button></div>
+            </form>
+          </div>
+          <div id="package" class="card" aria-live="polite"><h2>Scope package</h2><p class="muted">Build a package or open a saved version.</p></div>
+        </div>
+        <aside class="card"><h2>Project versions</h2><div id="versions" class="stack"></div></aside>
+      </div>
+    </section>
+  </main>
+  <footer>Business Labs capstone <span>•</span> Local operator console</footer>
+</body>
+</html>

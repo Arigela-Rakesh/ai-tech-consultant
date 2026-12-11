@@ -1,0 +1,506 @@
+[
+  {
+    "id": "EM-001",
+    "from": "customer001@example.com",
+    "subject": "Change our website name",
+    "body": "Where can I change the website name before inviting members?",
+    "expected_category": "how_to",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-002",
+    "from": "customer002@example.com",
+    "subject": "Coming Soon screen",
+    "body": "How can I put the directory into Staging Mode for the next two weeks?",
+    "expected_category": "how_to",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-003",
+    "from": "customer003@example.com",
+    "subject": "New member search URL",
+    "body": "Where do I change the member search URL to find-a-pro?",
+    "expected_category": "how_to",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-004",
+    "from": "customer004@example.com",
+    "subject": "Upload member CSV",
+    "body": "How do I import our first batch of members using a CSV file?",
+    "expected_category": "how_to",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-005",
+    "from": "customer005@example.com",
+    "subject": "Invoice logo",
+    "body": "What image format should I use for the invoice logo? I can ask our designer to export it.",
+    "expected_category": "how_to",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-006",
+    "from": "customer006@example.com",
+    "subject": "Directory name for our pilot",
+    "body": "Where is the directory name stored in the admin?",
+    "expected_category": "how_to",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-007",
+    "from": "customer007@example.com",
+    "subject": "Filter incomplete member profiles",
+    "body": "How do I control whether incomplete member profiles appear in the public member results?",
+    "expected_category": "how_to",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-008",
+    "from": "customer008@example.com",
+    "subject": "List members by plan",
+    "body": "How can I filter by membership plan from the admin member list?",
+    "expected_category": "how_to",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-009",
+    "from": "customer009@example.com",
+    "subject": "Google Maps key for import",
+    "body": "Which key should I check before geocoding a CSV of members?",
+    "expected_category": "how_to",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-010",
+    "from": "customer010@example.com",
+    "subject": "Welcome template for manual review",
+    "body": "Where do I choose a welcome email template for members we verify manually?",
+    "expected_category": "how_to",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-011",
+    "from": "customer011@example.com",
+    "subject": "Social login requirements",
+    "body": "What does the member dashboard require to enable social login?",
+    "expected_category": "how_to",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-012",
+    "from": "customer012@example.com",
+    "subject": "Prefer non-www",
+    "body": "Where do I change the URL Rules so the site uses non-www?",
+    "expected_category": "how_to",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-013",
+    "from": "customer013@example.com",
+    "subject": "CSV member import error",
+    "body": "The first 30 rows appear in the preview, but validation failed after I checked the data map.",
+    "expected_category": "troubleshooting",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-014",
+    "from": "customer014@example.com",
+    "subject": "Search URL returns 404",
+    "body": "I saved our new member search URL and it returns a 404 in a private window.",
+    "expected_category": "troubleshooting",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-015",
+    "from": "customer015@example.com",
+    "subject": "Email logo not showing",
+    "body": "Our invoice logo appears on invoices. The email logo is missing in the welcome message.",
+    "expected_category": "troubleshooting",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-016",
+    "from": "customer016@example.com",
+    "subject": "reCAPTCHA error",
+    "body": "Our signup form displays an invalid site key error after we switched domains.",
+    "expected_category": "troubleshooting",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-017",
+    "from": "customer017@example.com",
+    "subject": "Staging page is blank",
+    "body": "I enabled Staging Mode on our test directory. The homepage is blank on two browsers.",
+    "expected_category": "troubleshooting",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-018",
+    "from": "customer018@example.com",
+    "subject": "Stripe checkout keeps spinning",
+    "body": "The checkout screen is spinning after we select the trial membership.",
+    "expected_category": "troubleshooting",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-019",
+    "from": "customer019@example.com",
+    "subject": "Map results missing after CSV",
+    "body": "Our imported listings have street addresses, but they're not showing up in location search.",
+    "expected_category": "troubleshooting",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-020",
+    "from": "customer020@example.com",
+    "subject": "Public sign-up button broken",
+    "body": "Clicking the free plan signup button gives a 404 on mobile.",
+    "expected_category": "troubleshooting",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-021",
+    "from": "customer021@example.com",
+    "subject": "Search filters not working",
+    "body": "The admin search returns every member account when I apply the status filter.",
+    "expected_category": "troubleshooting",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-022",
+    "from": "customer022@example.com",
+    "subject": "Default sender failed email test",
+    "body": "Our default From email failed the test even after I checked it with our IT team.",
+    "expected_category": "troubleshooting",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-023",
+    "from": "customer023@example.com",
+    "subject": "Build a regional directory",
+    "body": "We want you to build a directory for six towns. Listings should be managed by our volunteer team.",
+    "expected_category": "project",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-024",
+    "from": "customer024@example.com",
+    "subject": "Migrate our training providers",
+    "body": "We want to migrate 800 provider listings from an old system and preserve their categories.",
+    "expected_category": "project",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-025",
+    "from": "customer025@example.com",
+    "subject": "Redesign a public directory",
+    "body": "Please redesign our current web directory for families. We have designs and a staging copy.",
+    "expected_category": "project",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-026",
+    "from": "customer026@example.com",
+    "subject": "Launch a supplier catalog",
+    "body": "We want to launch a supplier directory with free listings and invite-only onboarding.",
+    "expected_category": "project",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-027",
+    "from": "customer027@example.com",
+    "subject": "Integrate an external event calendar",
+    "body": "Could your team integrate our venue's event calendar with the member dashboard?",
+    "expected_category": "project",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-028",
+    "from": "customer028@example.com",
+    "subject": "New directory rollout",
+    "body": "We need a three-county directory rollout. The county teams will approve their own listings.",
+    "expected_category": "project",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-029",
+    "from": "customer029@example.com",
+    "subject": "Refund annual renewal",
+    "body": "Please refund the annual renewal that posted this morning. We thought the plan was monthly.",
+    "expected_category": "refund_cancel",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-030",
+    "from": "customer030@example.com",
+    "subject": "Cancel my membership",
+    "body": "Please cancel my membership at the end of the billing period. What information do you need?",
+    "expected_category": "refund_cancel",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-031",
+    "from": "customer031@example.com",
+    "subject": "Charged twice for February",
+    "body": "Our bank shows we were charged twice for the February invoice. Can you check reference INV-208?",
+    "expected_category": "refund_cancel",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-032",
+    "from": "customer032@example.com",
+    "subject": "Refund a trial upgrade",
+    "body": "I signed up for the trial yesterday and upgraded by mistake. Please reimburse the upgrade.",
+    "expected_category": "refund_cancel",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-033",
+    "from": "customer033@example.com",
+    "subject": "Chargeback question",
+    "body": "Our accounting team is preparing a chargeback for the duplicate fee. Who should review it first?",
+    "expected_category": "refund_cancel",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-034",
+    "from": "customer034@example.com",
+    "subject": "Cancel our subscription before renewal",
+    "body": "We are closing the project next month. Please cancel our subscription before the next renewal.",
+    "expected_category": "refund_cancel",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-035",
+    "from": "customer035@example.com",
+    "subject": "Unacceptable onboarding delays",
+    "body": "This is the third time we sent the same documents. The repeated delay is unacceptable.",
+    "expected_category": "complaint",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-036",
+    "from": "customer036@example.com",
+    "subject": "Complaint about a broken handoff",
+    "body": "I'm filing a complaint about the support handoff. The new agent asked for information we already supplied.",
+    "expected_category": "complaint",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-037",
+    "from": "customer037@example.com",
+    "subject": "Urgent issue before an event",
+    "body": "Urgent. Our event starts tomorrow and our members still have incomplete listings.",
+    "expected_category": "complaint",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-038",
+    "from": "customer038@example.com",
+    "subject": "Disappointed by communication",
+    "body": "I'm disappointed that the scheduled update passed without an email. Please find someone to own this.",
+    "expected_category": "complaint",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-039",
+    "from": "customer039@example.com",
+    "subject": "Ignored accessibility issue",
+    "body": "We feel ignored after two reports about the listing form. Can a supervisor review this?",
+    "expected_category": "complaint",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-040",
+    "from": "customer040@example.com",
+    "subject": "Frustrated by inconsistent answers",
+    "body": "I'm frustrated that your last two replies give different steps. We are waiting to tell our members.",
+    "expected_category": "complaint",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-041",
+    "from": "customer041@example.com",
+    "subject": "Quote for maps and filters",
+    "body": "Can you provide a quote for a map view and two extra directory filters?",
+    "expected_category": "quote",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-042",
+    "from": "customer042@example.com",
+    "subject": "Estimate for three microsites",
+    "body": "We are preparing next year's budget. Please estimate the effort for three small directory sites.",
+    "expected_category": "quote",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-043",
+    "from": "customer043@example.com",
+    "subject": "Pricing for data cleanup",
+    "body": "What would you charge for reviewing 400 listing addresses before import?",
+    "expected_category": "quote",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-044",
+    "from": "customer044@example.com",
+    "subject": "Proposal for launch support",
+    "body": "Can you share a proposal for two weeks of launch support, including the hourly rate?",
+    "expected_category": "quote",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-045",
+    "from": "customer045@example.com",
+    "subject": "Cost of welcome email templates",
+    "body": "What is the cost to create four welcome emails, each in English and French?",
+    "expected_category": "quote",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-046",
+    "from": "customer046@example.com",
+    "subject": "Any update on our import?",
+    "body": "We are checking in about the partner list we sent. Do you have a status update for our operations lead?",
+    "expected_category": "follow_up",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-047",
+    "from": "customer047@example.com",
+    "subject": "Follow-up after launch meeting",
+    "body": "I'm following up on our last call. Did the account manager confirm who will own the staging review?",
+    "expected_category": "follow_up",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-048",
+    "from": "customer048@example.com",
+    "subject": "Status of ticket 615",
+    "body": "We gave the case owner a screen recording two days ago. Could you share the status of ticket 615?",
+    "expected_category": "follow_up",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-049",
+    "from": "customer049@example.com",
+    "subject": "Checking in about the logo",
+    "body": "I'm checking in about the design approval we sent Monday. Our printer is waiting on the same file.",
+    "expected_category": "follow_up",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-050",
+    "from": "customer050@example.com",
+    "subject": "Following up on owner review",
+    "body": "After the last email we sent the requested notes. I'm following up before our internal Friday meeting.",
+    "expected_category": "follow_up",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-051",
+    "from": "customer051@example.com",
+    "subject": "Suspicious reset request",
+    "body": "Someone requested a password reset for our administrator. Please route this to the security team.",
+    "expected_category": "security",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-052",
+    "from": "customer052@example.com",
+    "subject": "Possible account takeover",
+    "body": "We noticed several unexpected edits yesterday and suspect an account takeover.",
+    "expected_category": "security",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-053",
+    "from": "customer053@example.com",
+    "subject": "Phishing message for member payments",
+    "body": "A member forwarded a phishing message asking for payment outside our site.",
+    "expected_category": "security",
+    "expected_review": "human",
+    "split": "development"
+  },
+  {
+    "id": "EM-054",
+    "from": "customer054@example.com",
+    "subject": "Unauthorized API credential request",
+    "body": "An email claiming to be from a vendor asked us to send our private key.",
+    "expected_category": "security",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-055",
+    "from": "customer055@example.com",
+    "subject": "Question from our owner",
+    "body": "She asked me to contact support about our page. I can collect more details tomorrow.",
+    "expected_category": "unknown",
+    "expected_review": "human",
+    "split": "evaluation"
+  },
+  {
+    "id": "EM-056",
+    "from": "customer056@example.com",
+    "subject": "New idea",
+    "body": "I have a folder of notes for the team. I would like to speak with somebody next week.",
+    "expected_category": "unknown",
+    "expected_review": "human",
+    "split": "evaluation"
+  }
+]

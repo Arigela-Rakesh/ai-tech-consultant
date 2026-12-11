@@ -1,0 +1,244 @@
+{
+  "configuration": "qwen2.5:1.5b",
+  "quick": true,
+  "summary": {
+    "knowledge": {
+      "passed": 5,
+      "cases": 6,
+      "median_ms": 4477.05,
+      "p95_ms": 6976.51,
+      "total_cost_usd": 0.0,
+      "provider_calls": 5
+    },
+    "inbox": {
+      "passed": 6,
+      "cases": 6,
+      "median_ms": 2125.53,
+      "p95_ms": 4531.53,
+      "total_cost_usd": 0.0,
+      "provider_calls": 6
+    },
+    "scope": {
+      "passed": 6,
+      "cases": 6,
+      "median_ms": 3348.93,
+      "p95_ms": 4889.06,
+      "total_cost_usd": 0.0,
+      "provider_calls": 5
+    }
+  },
+  "cases": [
+    {
+      "task": "knowledge",
+      "case": "KB01",
+      "passed": true,
+      "detail": "answered \u00b7 ollama",
+      "latency_ms": 6976.51,
+      "cost_usd": 0.0,
+      "models": [
+        "qwen2.5:1.5b"
+      ],
+      "provider_calls": 1
+    },
+    {
+      "task": "knowledge",
+      "case": "KB06",
+      "passed": true,
+      "detail": "answered \u00b7 ollama",
+      "latency_ms": 4859.69,
+      "cost_usd": 0.0,
+      "models": [
+        "qwen2.5:1.5b"
+      ],
+      "provider_calls": 1
+    },
+    {
+      "task": "knowledge",
+      "case": "KB11",
+      "passed": false,
+      "detail": "Missing answer phrase: list actions",
+      "latency_ms": 4094.41,
+      "cost_usd": 0.0,
+      "models": [
+        "qwen2.5:1.5b"
+      ],
+      "provider_calls": 1
+    },
+    {
+      "task": "knowledge",
+      "case": "KB12",
+      "passed": true,
+      "detail": "answered \u00b7 extractive_fallback",
+      "latency_ms": 5229.53,
+      "cost_usd": 0.0,
+      "models": [
+        "qwen2.5:1.5b"
+      ],
+      "provider_calls": 1
+    },
+    {
+      "task": "knowledge",
+      "case": "KB21",
+      "passed": true,
+      "detail": "answered \u00b7 ollama",
+      "latency_ms": 3002.87,
+      "cost_usd": 0.0,
+      "models": [
+        "qwen2.5:1.5b"
+      ],
+      "provider_calls": 1
+    },
+    {
+      "task": "knowledge",
+      "case": "KB22",
+      "passed": true,
+      "detail": "insufficient_evidence \u00b7 ollama",
+      "latency_ms": 14.07,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    },
+    {
+      "task": "inbox",
+      "case": "EM-001",
+      "passed": true,
+      "detail": "how_to \u00b7 ollama",
+      "latency_ms": 4531.53,
+      "cost_usd": 0.0,
+      "models": [
+        "qwen2.5:1.5b"
+      ],
+      "provider_calls": 1
+    },
+    {
+      "task": "inbox",
+      "case": "EM-003",
+      "passed": true,
+      "detail": "how_to \u00b7 safe_fallback",
+      "latency_ms": 1486.67,
+      "cost_usd": 0.0,
+      "models": [
+        "qwen2.5:1.5b"
+      ],
+      "provider_calls": 1
+    },
+    {
+      "task": "inbox",
+      "case": "EM-014",
+      "passed": true,
+      "detail": "troubleshooting \u00b7 ollama",
+      "latency_ms": 2764.4,
+      "cost_usd": 0.0,
+      "models": [
+        "qwen2.5:1.5b"
+      ],
+      "provider_calls": 1
+    },
+    {
+      "task": "inbox",
+      "case": "EM-028",
+      "passed": true,
+      "detail": "project \u00b7 safe_fallback",
+      "latency_ms": 815.42,
+      "cost_usd": 0.0,
+      "models": [
+        "qwen2.5:1.5b"
+      ],
+      "provider_calls": 1
+    },
+    {
+      "task": "inbox",
+      "case": "EM-041",
+      "passed": true,
+      "detail": "quote \u00b7 safe_fallback",
+      "latency_ms": 821.13,
+      "cost_usd": 0.0,
+      "models": [
+        "qwen2.5:1.5b"
+      ],
+      "provider_calls": 1
+    },
+    {
+      "task": "inbox",
+      "case": "EM-047",
+      "passed": true,
+      "detail": "follow_up \u00b7 ollama",
+      "latency_ms": 3838.31,
+      "cost_usd": 0.0,
+      "models": [
+        "qwen2.5:1.5b"
+      ],
+      "provider_calls": 1
+    },
+    {
+      "task": "scope",
+      "case": "SC01",
+      "passed": true,
+      "detail": "configuration \u00b7 ollama",
+      "latency_ms": 3122.91,
+      "cost_usd": 0.0,
+      "models": [
+        "qwen2.5:1.5b"
+      ],
+      "provider_calls": 1
+    },
+    {
+      "task": "scope",
+      "case": "SC03",
+      "passed": true,
+      "detail": "configuration \u00b7 ollama",
+      "latency_ms": 3299.5,
+      "cost_usd": 0.0,
+      "models": [
+        "qwen2.5:1.5b"
+      ],
+      "provider_calls": 1
+    },
+    {
+      "task": "scope",
+      "case": "SC07",
+      "passed": true,
+      "detail": "configuration \u00b7 ollama",
+      "latency_ms": 3398.37,
+      "cost_usd": 0.0,
+      "models": [
+        "qwen2.5:1.5b"
+      ],
+      "provider_calls": 1
+    },
+    {
+      "task": "scope",
+      "case": "SC10",
+      "passed": true,
+      "detail": "discovery \u00b7 ollama",
+      "latency_ms": 4889.06,
+      "cost_usd": 0.0,
+      "models": [
+        "qwen2.5:1.5b"
+      ],
+      "provider_calls": 1
+    },
+    {
+      "task": "scope",
+      "case": "SC11",
+      "passed": true,
+      "detail": "question \u00b7 ollama",
+      "latency_ms": 3458.64,
+      "cost_usd": 0.0,
+      "models": [
+        "qwen2.5:1.5b"
+      ],
+      "provider_calls": 1
+    },
+    {
+      "task": "scope",
+      "case": "SC22",
+      "passed": true,
+      "detail": "question \u00b7 ollama",
+      "latency_ms": 27.02,
+      "cost_usd": 0.0,
+      "models": [],
+      "provider_calls": 0
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+:root {
+  color-scheme: light;
+  --ink: #142c25;
+  --muted: #51675e;
+  --line: #d5e1d9;
+  --paper: #fff;
+  --canvas: #f2f6f1;
+  --green: #1a624c;
+  --dark: #102a24;
+  --accent: #def0e1;
+  --error-ink: #872e20;
+  --error-bg: #fff2ec;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--canvas); }
+[hidden] { display: none !important; }
+.topbar { background: var(--dark); color: #f4faf6; }
+.top-inner, main, footer { max-width: 1240px; margin: 0 auto; padding-inline: clamp(16px, 4vw, 48px); }
+.top-inner { display: flex; justify-content: space-between; align-items: center; min-height: 70px; gap: 14px; }
+.brand { color: inherit; text-decoration: none; font-weight: 650; display: inline-flex; align-items: center; gap: 11px; }
+.mark { background: #bde9c7; color: #102a24; padding: 7px 8px; border-radius: 7px; font-size: 13px; font-weight: 750; }
+.mode { font-size: 13px; color: #e2f6e7; border: 1px solid #608577; padding: 6px 10px; border-radius: 20px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 7px; border-bottom: 1px solid var(--line); padding-block: 18px 12px; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { border: 1px solid #adc4b8; background: var(--paper); border-radius: 7px; padding: 8px 12px; cursor: pointer; font-weight: 600; }
+button:hover { background: #eef7ef; }
+button:disabled { cursor: wait; opacity: .58; }
+button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible, a:focus-visible { outline: 3px solid #38856b; outline-offset: 3px; }
+.tab { border-color: transparent; background: transparent; }
+.tab.active { background: var(--accent); color: #174532; }
+.primary { background: var(--green); color: white; border-color: var(--green); }
+.primary:hover { background: #134c3c; }
+.intro { padding-block: 25px 22px; }
+h1 { font-size: clamp(29px, 4vw, 44px); line-height: 1.08; letter-spacing: -.04em; margin: 0; }
+.intro p { margin: 10px 0 0; color: var(--muted); font-size: 16px; line-height: 1.6; }
+h2 { font-size: 20px; margin: 0 0 14px; letter-spacing: -.025em; }
+h3 { font-size: 16px; margin: 16px 0 8px; }
+p { line-height: 1.55; }
+.layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr); gap: 18px; align-items: start; }
+.rail, .stack { display: grid; gap: 12px; align-content: start; }
+.rail { gap: 16px; }
+.card { background: var(--paper); border: 1px solid var(--line); border-radius: 13px; padding: clamp(16px, 3vw, 24px); box-shadow: 0 2px 7px #102a2408; }
+label { display: block; font-size: 14px; font-weight: 650; }
+form label + textarea { margin-top: 6px; }
+.stack label + textarea { margin-top: -5px; }
+input:is([type="email"],[type="text"],:not([type])), select, textarea { width: 100%; padding: 9px 11px; border: 1px solid #abc2b6; border-radius: 7px; background: #fcfefa; }
+textarea { resize: vertical; line-height: 1.5; }
+.check { display: flex; align-items: center; gap: 8px; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; }
+.result:not(:empty) { border-top: 1px solid var(--line); margin-top: 20px; padding-top: 12px; }
+.muted { color: var(--muted); }
+.status { font-weight: 650; color: var(--green); }
+.notice { padding: 10px 12px; border-radius: 7px; background: #eaf4ed; }
+.error { color: var(--error-ink); background: var(--error-bg); }
+.source-list { padding-inline-start: 20px; }
+.source-list li + li { margin-top: 7px; }
+a { color: #19604a; }
+.context { white-space: pre-wrap; overflow-wrap: anywhere; }
+details { border: 1px solid var(--line); border-radius: 7px; padding: 9px 10px; background: #fafcf9; }
+summary { font-weight: 650; cursor: pointer; }
+.item { text-align: left; font-weight: 550; overflow-wrap: anywhere; }
+.outline { padding: 10px 12px; border-left: 3px solid #a0c6b0; background: #f4f9f3; }
+.emphasis { font-weight: 650; }
+footer { margin-top: 30px; padding-block: 16px 24px; color: var(--muted); font-size: 13px; }
+footer span { margin: 0 5px; }
+@media (max-width: 720px) {
+  .layout { grid-template-columns: 1fr; }
+  .top-inner { min-height: 62px; }
+  .tab { padding-inline: 9px; }
+}

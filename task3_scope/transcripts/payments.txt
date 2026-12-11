@@ -1,0 +1,11 @@
+Synthetic role-play script. Project Oakwell Member Network. Payments and onboarding.
+[00:00] Consultant: Which part of signup needs help?
+[00:12] Client: We need to connect Stripe as the payment gateway on staging.
+[00:35] Client: We want to import members from a CSV of our existing partner list.
+[00:57] Consultant: Is the CSV already final?
+[01:09] Client: Dependency: our operations lead must verify the consent field and membership-plan mapping.
+[01:27] Client: Please configure the welcome email template for manual review before members are admitted.
+[01:43] Client: Could we send an SMS confirmation when someone checks out?
+[01:58] Consultant: Is it a required launch deliverable?
+[02:04] Client: Exclusion: migrating legacy subscriptions is outside the launch scope.
+[02:25] Client: Budget: review cost after discovery and provider setup details.

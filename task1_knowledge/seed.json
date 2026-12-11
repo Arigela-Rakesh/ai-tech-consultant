@@ -1,0 +1,101 @@
+[
+  {
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000042195",
+    "title": "General Settings",
+    "text": "To rename the site, open Settings > General Settings and update Website Name. The General tab also controls the website phone, default sender name and From email address, admin notification email, email signature, and Website Status. Select Staging Mode to show a Coming Soon page. Search Engine Visibility controls indexing. Express Registration requires SSL and an available free membership plan.",
+    "keywords": "website title business rename staging mode sender email signature phone notifications visibility indexing express registration coming soon"
+  },
+  {
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000074107",
+    "title": "Member Search Settings",
+    "text": "Open Settings > General Settings > Search. Default Member Search URL changes the path for member results. Require Complete Member Profiles filters incomplete profiles and lets you choose required fields. Member Categories controls sorting. Location Matching controls location behaviour.",
+    "keywords": "search tab member category filter public directory member result location sort URL complete profile general settings",
+    "images": [
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188037616/original/lTktURDHt7CZv8ZgbvO2sTDNexgIaKkdWw.png?1793985596",
+        "alt": "The Search Results Page section shows three numbered settings: Default Member Search URL, Require Complete Member Profiles, and Google Search Assist.",
+        "section": 0,
+        "status": "source_alt",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000103849",
+    "title": "Admin Member Search Filters",
+    "text": "Under My Members > Search Members, administrators can filter by membership plan, account status, primary category, join date range, email address, member ID and other member properties.",
+    "keywords": "admin member filter joined date duplicate search status join email member names subcategory tags"
+  },
+  {
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000049274",
+    "title": "Membership Plan Search Visibility",
+    "text": "In Finance > Membership Plans, open the plan's Search Visibility tab. Use Are These Members Searchable on the Website to determine whether plan members appear in public-facing search, and Can Unregistered Visitors View These Members for visibility on members-only sites.",
+    "keywords": "paid membership plan hide listings visitor listing searchable unregistered access public search visibility"
+  },
+  {
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558475",
+    "title": "Import Members via CSV",
+    "text": "Open My Members > Search Members, then List Actions > Import Members via CSV File. Select a membership plan, upload the CSV file, review the data map and confirm the import. Geocoding imported addresses needs a working Google Maps server key.",
+    "keywords": "import csv member upload migration spreadsheet list actions field map bulk geocoding"
+  },
+  {
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673830",
+    "title": "Set Up a Payment Gateway",
+    "text": "Use Finance > Payment Settings to configure a payment gateway. The required credentials depend on the provider. Before changing providers, verify whether existing billing data can be retained. Importing a valid Stripe customer ID can associate imported members with existing Stripe customers.",
+    "keywords": "payment processor gateway Stripe existing subscription checkout PayPal payment credentials migrate"
+  },
+  {
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000050980",
+    "title": "General Settings Integrations",
+    "text": "Open Settings > General Settings > Integrations after connecting a live domain. The tab contains Google Maps and reCAPTCHA configuration. New directoryup.com subdomains have test credentials for both. Review production keys before launch.",
+    "keywords": "recaptcha spam forms Google Maps key live domain test integration"
+  },
+  {
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000100503",
+    "title": "Setup Wizard",
+    "text": "Start the Setup Wizard from the admin dashboard. The wizard asks for the site name and audience, can create a logo and a temporary URL, and links to options for connecting a custom domain and inviting other admins.",
+    "keywords": "setup wizard getting started launch directory domain invite administrator"
+  },
+  {
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000051027",
+    "title": "Directory Setup Essentials",
+    "text": "The setup guide lists baseline steps for general settings, company email, launching on a custom domain and configuring payments. Google Maps should be configured to work on the connected domain.",
+    "keywords": "setup checklist connect domain launch launch company email basic"
+  },
+  {
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000049066",
+    "title": "Membership Plan Member Dashboard",
+    "text": "Membership plan dashboard settings control options shown to members. To offer social login, the site needs its final live domain and an installed SSL certificate. Enable the corresponding integration as well.",
+    "keywords": "membership plan dashboard social login SSL certificate banner profile analytics"
+  },
+  {
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000048891",
+    "title": "Membership Plan Sign-Ups and Upgrades",
+    "text": "Finance > Membership Plans > Sign Ups & Upgrades includes a control for disabling public sign-up pages and a choice of welcome email template. Manual review can use the welcome template for manually verified members.",
+    "keywords": "sign up upgrade checkout disable public sign up welcome manual review email template"
+  },
+  {
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000110339",
+    "title": "Advanced Settings URL Rules",
+    "text": "The URL Rules tab includes a control to prefer www or non-www and requires refreshing the htaccess file after the setting changes. Member signup pages normally use a checkout path derived from the membership plan ID.",
+    "keywords": "www non-www redirects canonical signup URL checkout path htaccess"
+  },
+  {
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000110340",
+    "title": "Advanced Member Settings",
+    "text": "The Members tab under Advanced Settings contains member rules, including a maximum for categories shown per member in search results and controls for profile photo warnings and listing-form HTML.",
+    "keywords": "member categories maximum limit result listing profile photo format"
+  },
+  {
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000110384",
+    "title": "General Settings Admin Update",
+    "text": "The General Settings tabs include General, Brand Images, Social Media, Localization, Search and Integrations. Set website, email or invoice logo images in Brand Images. Email logo formats include JPG, PNG and GIF.",
+    "keywords": "brand image email invoice logo format design change header settings"
+  },
+  {
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558389",
+    "title": "General Settings Social Media Tab",
+    "text": "Use the Social Media tab in General Settings to configure links to the business's social profiles.",
+    "keywords": "social media links Instagram Facebook LinkedIn header profiles"
+  }
+]
