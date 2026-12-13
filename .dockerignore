@@ -1,0 +1,8 @@
+.git
+.env
+.env.*
+runtime/
+**/node_modules/
+**/__pycache__/
+**/*.pyc
+**/*.sqlite*
